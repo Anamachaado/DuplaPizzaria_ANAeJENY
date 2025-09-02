@@ -1,0 +1,289 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background-color: #f5f5f5;
+
+    padding: 20px;
+
+}
+
+.titulo-principal {
+
+    text-align: center;
+
+    color: #ff0000;
+
+    margin-bottom: 30px;
+
+    font-size: 24px;
+
+}
+
+.container-pizzas {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.cabecalho{
+
+    position: sticky;
+
+    top: 0;
+
+    background: #ff0000;
+
+    color: white;
+
+    padding: 10px 0;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    z-index: 100;
+
+}
+
+.card-pizza {
+
+    position: relative;
+
+    display: block;
+
+    width: 300px;
+
+    height: 390px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease;
+
+}
+
+.card-pizza:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.badge-novo {
+
+    position: absolute;
+
+    top: 10px;
+
+    right: 10px;
+
+    background: #ff5100;
+
+    color: white;
+
+    padding: 5px 10px;
+
+    border-radius: 15px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    z-index: 2;
+
+}
+
+.imagem-pizza {
+
+    width: 100%;
+
+    height: 200px;
+
+    background: linear-gradient(135deg, #ffcd45 0%, #ffa41b 100%);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: white;
+
+    font-size: 65px;
+
+    font-weight: bold;
+
+}
+
+.ingredientes {
+
+    padding: 15px;
+
+}
+
+.nome-pizza {
+
+    display: block;
+
+    font-size: 18px;
+
+    color: #ee0000;
+
+    margin-bottom: 1px;
+
+    margin-left: 15px;
+    
+    margin-top: 10px;
+}
+
+.preco-antigo {
+
+    display: inline;
+
+    text-decoration: line-through;
+
+    color: #999;
+
+    margin-left: 15px;
+
+    margin-right: 10px;
+
+}
+
+.preco-atual {
+
+    display: inline;
+
+    color: #e74c3c;
+
+    font-weight: bold;
+
+    font-size: 20px;
+
+    margin-right: 15px;
+
+}
+
+.botoes {
+
+    margin-top: 15px;
+
+    text-align: center;
+
+}
+
+.botao {
+
+    display: inline-block;
+
+    padding: 7px 60px;
+
+    margin: 0 5px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    transition: all 0.3s ease;
+
+}
+
+.botao-pedir {
+
+    background: #27ae60;
+
+    color: white;
+
+}
+
+.botao-pedir:hover {
+
+    background: #229954;
+
+}
+
+  .explicacao {
+
+            height: 100px;
+
+            margin: 20px auto;
+
+            max-width: 800px;
+
+            border-radius: 8px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #999
+
+            font-size: 15px;
+
+            text-align: center;
+
+        }
+
+        .conteudo-extra {
+
+            text-align: center;
+
+            max-width: 3000px;
+
+            margin: 40px auto;
+
+            background: white;
+
+            color: rgb(82, 82, 82);
+
+            padding: 20px;
+
+            border-radius: 8px;
+
+            line-height: 2.0;
+
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.212);
+
+
+        }
+
+        .conteudo-extra h2 {
+
+            color: #ff0000;
+
+            margin-bottom: 26px;
+ 
+            text-align: center;
+
+        }
